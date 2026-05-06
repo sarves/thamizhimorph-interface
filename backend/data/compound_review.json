@@ -1,0 +1,253 @@
+{
+  "compounds": {
+    "செய்யவேண்டும்": {
+      "compound": "செய்யவேண்டும்",
+      "status": "approved",
+      "segments": [
+        {
+          "text": "செய்ய",
+          "role": "verb",
+          "selectedAnalysis": null,
+          "analysisOptions": [
+            {
+              "index": 0,
+              "lemma": "செய்",
+              "analysis": "verb+nonfin+sim+sup+inf"
+            }
+          ]
+        },
+        {
+          "text": "வேண்டும்",
+          "role": "aux",
+          "selectedAnalysis": null,
+          "analysisOptions": [
+            {
+              "index": 0,
+              "lemma": "வேண்டு",
+              "analysis": "verb+nonfin+sim+sup+futANDadjpart"
+            },
+            {
+              "index": 1,
+              "lemma": "வேண்டு",
+              "analysis": "def+verb+fin+fut+3sgn"
+            }
+          ]
+        }
+      ],
+      "submittedAt": "2026-05-06T16:04:40Z",
+      "updatedAt": "2026-05-06T16:04:59Z",
+      "approvedAt": null,
+      "approvedBy": null
+    },
+    "வந்துகொண்டிருந்தான்": {
+      "compound": "வந்துகொண்டிருந்தான்",
+      "status": "approved",
+      "segments": [
+        {
+          "text": "வந்து",
+          "role": "verb",
+          "selectedAnalysis": 0,
+          "analysisOptions": [
+            {
+              "index": 0,
+              "lemma": "வா",
+              "analysis": "verb+nonfin+sim+vpart"
+            }
+          ]
+        },
+        {
+          "text": "கொண்டு",
+          "role": "continuous",
+          "selectedAnalysis": 0,
+          "analysisOptions": [
+            {
+              "index": 0,
+              "lemma": "கொள்",
+              "analysis": "verb+nonfin+sim+vpart"
+            }
+          ]
+        },
+        {
+          "text": "இருந்தான்",
+          "role": "continuous",
+          "selectedAnalysis": 0,
+          "analysisOptions": [
+            {
+              "index": 0,
+              "lemma": "இரு",
+              "analysis": "verb+fin+sim+strong+past+noeuph+3sgm"
+            }
+          ]
+        }
+      ],
+      "submittedAt": "2026-05-06T16:06:20Z",
+      "updatedAt": "2026-05-06T16:06:20Z",
+      "approvedAt": null,
+      "approvedBy": null
+    },
+    "செய்துகொண்டிருந்தான்": {
+      "compound": "செய்துகொண்டிருந்தான்",
+      "status": "approved",
+      "segments": [
+        {
+          "text": "செய்து",
+          "role": "verb",
+          "selectedAnalysis": 0,
+          "analysisOptions": [
+            {
+              "index": 0,
+              "lemma": "செய்",
+              "analysis": "verb+nonfin+sim+vpart"
+            }
+          ]
+        },
+        {
+          "text": "கொண்டு",
+          "role": "modal",
+          "selectedAnalysis": 0,
+          "analysisOptions": [
+            {
+              "index": 0,
+              "lemma": "கொள்",
+              "analysis": "verb+nonfin+sim+vpart"
+            }
+          ]
+        },
+        {
+          "text": "இருந்தான்",
+          "role": "modal",
+          "selectedAnalysis": 0,
+          "analysisOptions": [
+            {
+              "index": 0,
+              "lemma": "இரு",
+              "analysis": "verb+fin+sim+strong+past+noeuph+3sgm"
+            }
+          ]
+        }
+      ],
+      "submittedAt": "2026-05-06T16:21:54Z",
+      "updatedAt": "2026-05-06T16:21:54Z",
+      "approvedAt": null,
+      "approvedBy": null
+    },
+    "கொடுத்துக்கொண்டிருந்தான்": {
+      "compound": "கொடுத்துக்கொண்டிருந்தான்",
+      "status": "approved",
+      "segments": [
+        {
+          "text": "கொடுத்து",
+          "role": "verb",
+          "selectedAnalysis": 0,
+          "analysisOptions": [
+            {
+              "index": 0,
+              "lemma": "கொடு",
+              "analysis": "verb+nonfin+sim+vpart"
+            }
+          ]
+        },
+        {
+          "text": "கொண்டு",
+          "role": "modal",
+          "selectedAnalysis": 0,
+          "analysisOptions": [
+            {
+              "index": 0,
+              "lemma": "கொள்",
+              "analysis": "verb+nonfin+sim+vpart"
+            }
+          ]
+        },
+        {
+          "text": "இருந்தான்",
+          "role": "modal",
+          "selectedAnalysis": 0,
+          "analysisOptions": [
+            {
+              "index": 0,
+              "lemma": "இரு",
+              "analysis": "verb+fin+sim+strong+past+noeuph+3sgm"
+            }
+          ]
+        }
+      ],
+      "submittedAt": "2026-05-06T16:28:39Z",
+      "updatedAt": "2026-05-06T16:28:39Z",
+      "approvedAt": null,
+      "approvedBy": null
+    },
+    "கிடைக்கவுள்ள": {
+      "compound": "கிடைக்கவுள்ள",
+      "status": "approved",
+      "segments": [
+        {
+          "text": "கிடைக்க",
+          "role": "verb",
+          "selectedAnalysis": 1,
+          "analysisOptions": [
+            {
+              "index": 0,
+              "lemma": "கிடை",
+              "analysis": "verb+fin+sim+opt"
+            },
+            {
+              "index": 1,
+              "lemma": "கிடை",
+              "analysis": "verb+nonfin+sim+sup+inf"
+            }
+          ]
+        },
+        {
+          "text": "உள்ள",
+          "role": "aspect",
+          "selectedAnalysis": 1,
+          "analysisOptions": [
+            {
+              "index": 0,
+              "lemma": "உள்ளு",
+              "analysis": "verb+nonfin+sim+sup+inf"
+            },
+            {
+              "index": 1,
+              "lemma": "உள்",
+              "analysis": "def+verb+nonfin+adjpart"
+            }
+          ]
+        }
+      ],
+      "submittedAt": "2026-05-06T16:40:09Z",
+      "updatedAt": "2026-05-06T18:14:20Z",
+      "approvedAt": "2026-05-06T18:14:20Z",
+      "approvedBy": "admin"
+    },
+    "குறிப்பிட்டிருந்தார்": {
+      "compound": "குறிப்பிட்டிருந்தார்",
+      "status": "approved",
+      "segments": [
+        {
+          "text": "குறிப்பிட்டு",
+          "role": "verb",
+          "selectedAnalysis": null,
+          "analysisOptions": []
+        },
+        {
+          "text": "இருந்தார்",
+          "role": "aspect",
+          "selectedAnalysis": 0,
+          "analysisOptions": [
+            {
+              "index": 0,
+              "lemma": "இரு",
+              "analysis": "verb+fin+sim+strong+past+noeuph+3sgeh"
+            }
+          ]
+        }
+      ],
+      "submittedAt": "2026-05-06T16:40:59Z",
+      "updatedAt": "2026-05-06T18:14:42Z",
+      "approvedAt": "2026-05-06T18:14:42Z",
+      "approvedBy": "admin"
+    }
+  }
+}

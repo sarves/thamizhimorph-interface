@@ -1,0 +1,63 @@
+{
+  "schemeName": "ThamizhiMorph Roman",
+  "description": "Tamil to Roman mapping based on the Roman column in the supplied Pope-style tables.",
+  "virama": "்",
+  "inherentVowel": "a",
+  "consonants": {
+    "க்": "k",
+    "ங்": "ng",
+    "ச்": "c",
+    "ஞ்": "ñ",
+    "ட்": "d",
+    "ண்": "N",
+    "த்": "t",
+    "ந்": "nh",
+    "ப்": "p",
+    "ம்": "m",
+    "ய்": "y",
+    "ர்": "r",
+    "ல்": "l",
+    "வ்": "v",
+    "ழ்": "Z",
+    "ள்": "L",
+    "ற்": "R",
+    "ன்": "n"
+  },
+  "independentVowels": {
+    "அ": "a",
+    "ஆ": "aa",
+    "இ": "i",
+    "ஈ": "ii",
+    "உ": "u",
+    "ஊ": "uu",
+    "எ": "e",
+    "ஏ": "ee",
+    "ஐ": "ai",
+    "ஒ": "o",
+    "ஓ": "oo",
+    "ஔ": "au"
+  },
+  "vowelSigns": {
+    "ா": "aa",
+    "ி": "i",
+    "ீ": "ii",
+    "ு": "u",
+    "ூ": "uu",
+    "ெ": "e",
+    "ே": "ee",
+    "ை": "ai",
+    "ொ": "o",
+    "ோ": "oo",
+    "ௌ": "au"
+  },
+  "romanToTamilOverrides": {
+    "ñ": "ஞ்",
+    "ng": "ங்",
+    "nh": "ந்",
+    "N": "ண்",
+    "Z": "ழ்",
+    "L": "ள்",
+    "R": "ற்"
+  }
+}
+

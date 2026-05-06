@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ThamizhiMorph - Tamil Morphological Analyser</title>
+    <link rel="stylesheet" href="/thamizhimorph/static/styles.css">
+  </head>
+  <body>
+    <header class="app-header">
+      <div>
+        <!-- <p class="eyebrow">Thamizhi Morphological Analyser</p> -->
+        <img src="/thamizhimorph/static/logo.png" height="100px" /> <br />
+	<h2> ThamizhiMorph: Thamizhi Morphological Analyser </h2>
+      </div>
+      <nav>
+        <a href="/thamizhimorph">Application</a>
+        <a href="/thamizhimorph/possible-analyses">Possible Analyses</a>
+        <a href="/thamizhimorph/documentation">Documentation</a>
+        <a href="/thamizhimorph/docs">API</a>
+      </nav>
+    </header>
+
+    <main class="app-shell">
+      <section class="panel input-panel">
+        <div class="panel-title">
+          <h2>Input</h2>
+          <select id="inputMode" aria-label="Input mode">
+            <option value="auto">Auto detect</option>
+            <option value="tamil">Tamil script</option>
+            <option value="roman">Romanised</option>
+          </select>
+        </div>
+        <textarea id="sourceText" spellcheck="false" placeholder="Type Tamil or romanised text here">செய்தேன் நடந்தேன்</textarea>
+        <div class="actions">
+          <button id="analyzeButton" type="button">Analyze</button>
+          <button id="clearButton" type="button" class="secondary">Clear</button>
+        </div>
+      </section>
+
+      <section class="results-section">
+        <div class="panel-title">
+          <h2>Analysis Table</h2>
+          <span id="statusText" class="status">Ready</span>
+        </div>
+        <div id="messageBox" class="message-box" hidden></div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Token</th>
+                <th>Segment</th>
+                <th>Lemma Tamil</th>
+                <th>Lemma Roman</th>
+                <th>Lemma Translation</th>
+                <th>FST Analysis</th>
+                <th>UD Features</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="resultsBody">
+              <tr>
+                <td colspan="8" class="empty">Run an analysis to see results.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="contact-band">
+	<h2> Cite us </h2>
+	<p>Sarveswaran, K., Dias, G., & Butt, M. (2021). ThamizhiMorph: A morphological parser for the Tamil language. Machine Translation, 35(1), 37-70. <br />
+<br /> Sarveswaran, K., Dias, G. and Butt, M.: “Using Meta-Morph Rules to develop Morphological Analysers: A case study concerning Tamil”, 14th International Conference on Finite-State Methods and Natural Language Processing,Dresden, Germany, September 23–25, 2019. <br />
+<br /> Sarveswaran, K., Dias, G. and Butt, M.: “ThamizhiFST: A Morphological Analyser and Generator for Tamil Verbs,” 3rd International Conference on Information Technology Research (ICITR), pp. 1-6, Moratuwa, Sri Lanka, 2018. </p>
+        <h2>Project lead</h2>
+        <p>Dr. Kengatharaiyer Sarveswaran, University of Jaffna. <a href="mailto:sarves@univ.jfn.ac.lk">sarves@univ.jfn.ac.lk</a> (2018-)</p>
+       <br />  
+	<h3>Contributors: </h3>
+	<p>Francesca Hoffmeier, University of Konstanz. (2025-)</p>
+        <p>Sumirtha Karunakaran, University of Jaffna (2025)</p>
+	<br />
+	For more information: <a href="https://github.com/sarves/thamizhi-morph"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Octicons-mark-github.svg/500px-Octicons-mark-github.svg.png" height="20px" /> </a>
+      </section>
+    </main>
+
+    <script src="/thamizhimorph/static/app.js"></script>
+  </body>
+</html>

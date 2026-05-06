@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Possible Analyses - ThamizhiMorph-all</title>
+    <link rel="stylesheet" href="/thamizhimorph/static/styles.css">
+  </head>
+  <body>
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">Compound Review Workspace</p>
+        <h1>Possible Analyses</h1>
+      </div>
+      <nav>
+        <a href="/thamizhimorph">Application</a>
+        <a href="/thamizhimorph/possible-analyses">Possible Analyses</a>
+        <a href="/thamizhimorph/documentation">Documentation</a>
+        <a href="/thamizhimorph/docs">API</a>
+      </nav>
+    </header>
+
+    <main class="app-shell">
+      <section class="panel input-panel">
+        <div class="panel-title">
+          <h2>Input For Segmentation</h2>
+          <select id="inputMode" aria-label="Input mode">
+            <option value="auto">Auto detect</option>
+            <option value="tamil">Tamil script</option>
+            <option value="roman">Romanised</option>
+          </select>
+        </div>
+        <textarea id="sourceText" spellcheck="false" placeholder="Type Tamil or romanised text here"></textarea>
+        <div class="actions">
+          <button id="suggestButton" type="button">Show Possible Analyses</button>
+          <button id="clearButton" type="button" class="secondary">Clear</button>
+        </div>
+      </section>
+
+      <section class="results-section">
+        <div class="panel-title">
+          <h2>Compound Segmentation</h2>
+          <span id="statusText" class="status">Ready</span>
+        </div>
+        <div id="messageBox" class="message-box" hidden></div>
+        <div id="compoundPromptBox" class="prompt-list">
+          <p class="empty-note">Enter text to prepare compound segmentations for review.</p>
+        </div>
+      </section>
+
+      <section class="results-section">
+        <div class="panel-title">
+          <h2>Pending Review</h2>
+          <span class="status">Tamil script approval store</span>
+        </div>
+        <div id="pendingBox" class="prompt-list">
+          <p class="empty-note">No pending items loaded.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="/static/possible-analyses.js"></script>
+  </body>
+</html>

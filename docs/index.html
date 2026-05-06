@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ThamizhiMorph-all Documentation</title>
+    <link rel="stylesheet" href="/thamizhimorph/static/styles.css">
+  </head>
+  <body>
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">Documentation</p>
+        <h2>ThamizhiMorph: Thamizhi Morphological Analyser</h2>
+      </div>
+      <nav>
+        <a href="/thamizhimorph">Application</a>
+        <a href="/thamizhimorph/possible-analyses">Possible Analyses</a>
+        <a href="/thamizhimorph/documentation">Documentation</a>
+        <a href="/thamizhimorph/docs">API</a>
+      </nav>
+    </header>
+
+    <main class="doc-shell">
+      <section class="doc-section">
+        <h2>What Is New</h2>
+        <p>ThamizhiMorph extends the base analyzer with compound segmentation workflow, FST support through configuration, guesser integration, lemma translation mapping, and a review queue that moves user-confirmed segmentations from a pending text file into an approved JSON store.</p>
+      </section>
+
+      <section class="doc-section">
+        <h2>Technical Overview</h2>
+        <p>ThamizhiMorph is designed around a finite-state morphological analyser for Tamil words. The analyser described in the project report uses the FOMA toolkit and separates lexical morphology from morphophonological alternation rules.</p>
+        <div>
+          <div>
+            <h3>Lexicon</h3>
+            <p>The lexi encodes Tamil verb morphology. It includes multi-character morphological tags, flag diacritics, regular verb classes, defective verbs, and separate structures for finite and non-finite verb forms.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Morphological Tags</h2>
+        <p>The report lists multi-character symbols used to identify grammatical and structural information attached to morphemes. These include:</p>
+        <ul class="tag-list">
+          <li>+verb</li>
+          <li>+fin</li>
+          <li>+nonfin</li>
+          <li>+sim</li>
+          <li>+strong</li>
+          <li>+weak</li>
+          <li>+imp</li>
+          <li>+ind</li>
+          <li>+opt</li>
+          <li>+caus</li>
+          <li>+neg</li>
+          <li>+past</li>
+          <li>+pres</li>
+          <li>+fut</li>
+          <li>+euph</li>
+          <li>+noeuph</li>
+          <li>+inf</li>
+          <li>+vpart</li>
+          <li>+con</li>
+          <li>+adjpart</li>
+          <li>+futANDadjpart</li>
+          <li>+sup</li>
+          <li>+phon</li>
+          <li>+1sg</li>
+          <li>+2sg</li>
+          <li>+3sgm</li>
+          <li>+3sgf</li>
+          <li>+3sgn</li>
+          <li>+1pl</li>
+          <li>+2pl</li>
+          <li>+3pler</li>
+          <li>+3pln</li>
+          <li>+C1</li>
+          <li>+CII</li>
+          <li>+CI2</li>
+        </ul>
+      </section>
+
+      <section class="doc-section">
+        <h2>Flag Diacritics</h2>
+        <p>Flag diacritics constrain combinations that are easier to model as feature checks than as purely phonological rules. They prevent overgeneration by ensuring, for example, that positive imperatives do not combine with negative imperative person-number-gender markers.</p>
+        <div class="doc-grid">
+          <div>
+            <h3>Class and Tense Constraints</h3>
+            <p>Verb stems are marked as strong or weak. Class-specific flags select valid past markers such as <span class="mono">t</span>, <span class="mono">d</span>, <span class="mono">R</span>, <span class="mono">in</span>, and <span class="mono">k</span>; present markers such as <span class="mono">kiR/kinR</span> and <span class="mono">kkiR/kkinR</span>; and future markers such as <span class="mono">v</span>, <span class="mono">p</span>, and <span class="mono">pp</span>.</p>
+          </div>
+          <div>
+            <h3>Derived Forms</h3>
+            <p>Other flags select support morphemes, optative markers <span class="mono">ka/kka</span>, causative markers <span class="mono">vi/pi/ppi</span>, euphonic endings, finite versus non-finite paths, and restrictions on future, causative, negative, and participial forms.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Verb Classes and Structures</h2>
+        <p>The analyser uses 12 regular verb classes. Each class has parameters for stem strength, tense markers, optative and causative markers, and support morphemes. Finite forms include positive and negative imperatives, indicative past/present/future, euphonic indicative forms, negative indicative forms, optatives, and causatives.</p>
+        <p>Non-finite forms include infinitives, verbal participles, adjectival participles, conditionals, causatives, sandhi forms, and mood-part forms. The report also notes defective verbs and complex verbs as areas requiring further modelling.</p>
+      </section>
+
+      <section class="doc-section">
+        <h2>Transliteration Scheme</h2>
+        <div class="doc-grid">
+          <div>
+            <h3>Consonants</h3>
+            <table>
+              <tbody>
+                <tr><td lang="ta">க்</td><td>k</td><td lang="ta">ங்</td><td>ng</td><td lang="ta">ச்</td><td>c</td></tr>
+                <tr><td lang="ta">ஞ்</td><td>ñ</td><td lang="ta">ட்</td><td>d</td><td lang="ta">ண்</td><td>N</td></tr>
+                <tr><td lang="ta">த்</td><td>t</td><td lang="ta">ந்</td><td>nh</td><td lang="ta">ப்</td><td>p</td></tr>
+                <tr><td lang="ta">ம்</td><td>m</td><td lang="ta">ய்</td><td>y</td><td lang="ta">ர்</td><td>r</td></tr>
+                <tr><td lang="ta">ல்</td><td>l</td><td lang="ta">வ்</td><td>v</td><td lang="ta">ழ்</td><td>Z</td></tr>
+                <tr><td lang="ta">ள்</td><td>L</td><td lang="ta">ற்</td><td>R</td><td lang="ta">ன்</td><td>n</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3>Vowels</h3>
+            <table>
+              <tbody>
+                <tr><td lang="ta">அ</td><td>a</td><td lang="ta">ஆ</td><td>aa</td><td lang="ta">இ</td><td>i</td></tr>
+                <tr><td lang="ta">ஈ</td><td>ii</td><td lang="ta">உ</td><td>u</td><td lang="ta">ஊ</td><td>uu</td></tr>
+                <tr><td lang="ta">எ</td><td>e</td><td lang="ta">ஏ</td><td>ee</td><td lang="ta">ஐ</td><td>ai</td></tr>
+                <tr><td lang="ta">ஒ</td><td>o</td><td lang="ta">ஓ</td><td>oo</td><td lang="ta">ஔ</td><td>au</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Examples</h2>
+        <div class="example-grid">
+          <article class="example-card">
+            <h3>Class 1: <span class="mono">cey</span> / <span lang="ta">செய்</span></h3>
+            <p><span class="mono">ceyteen</span> / <span lang="ta">செய்தேன்</span> - indicative past</p>
+            <p><span class="mono">ceykinReen</span> / <span lang="ta">செய்கின்றேன்</span> - indicative present</p>
+            <p><span class="mono">ceyyaamal</span> / <span lang="ta">செய்யாமல்</span> - negative verbal participle</p>
+          </article>
+          <article class="example-card">
+            <h3>Class 2: <span class="mono">aaL</span> / <span lang="ta">ஆள்</span></h3>
+            <p><span class="mono">aaNdeen</span> / <span lang="ta">ஆண்டேன்</span> - indicative past</p>
+            <p><span class="mono">aaLveen</span> / <span lang="ta">ஆள்வேன்</span> - indicative future</p>
+            <p><span class="mono">aaLaamal</span> / <span lang="ta">ஆளாமல்</span> - negative verbal participle</p>
+          </article>
+          <article class="example-card">
+            <h3>Class 12: <span class="mono">nhada</span> / <span lang="ta">நட</span></h3>
+            <p><span class="mono">nhadanhteen</span> / <span lang="ta">நடந்தேன்</span> - indicative past</p>
+            <p><span class="mono">nhadakkinReen</span> / <span lang="ta">நடக்கின்றேன்</span> - indicative present</p>
+            <p><span class="mono">nhadakkaamal</span> / <span lang="ta">நடக்காமல்</span> - negative verbal participle</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact-band">
+      </section>
+    </main>
+  </body>
+</html>
